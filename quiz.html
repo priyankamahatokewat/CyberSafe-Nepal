@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Cyber Quiz | CyberSafe Nepal</title>
+    <meta name="description" content="Cyber Quiz: beginner cybersecurity awareness for Nepal.">
+    <link rel="icon" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <script>try { if (localStorage.getItem('cs-theme') === 'light') document.documentElement.dataset.theme = 'light' } catch (e) { }</script>
+</head>
+
+<body>
+    <div class="particles" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <header><a class="logo" href="index.html"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true">
+                <path d="M12 2 4 5v6c0 5 4 9 8 11 4-2 8-6 8-11V5zM8 12l3 3 5-6" />
+            </svg>CyberSafe Nepal</a>
+        <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="learn.html">Learn</a><a
+                href="safety-tips.html">Safety Tips</a><a href="quiz.html" aria-current="page">Cyber Quiz</a><a
+                href="nepal-awareness.html">Nepal Awareness</a><a href="contact.html">Contact</a></nav>
+        <button id="theme">Light mode</button>
+    </header>
+    <main>
+        <section class="intro">
+            <h1>Cyber quiz</h1>
+            <p>15 questions with instant explanations.</p>
+        </section>
+        <p id="best"></p>
+        <div id="quiz" class="card" aria-live="polite"></div><noscript>Please enable JavaScript.</noscript>
+    </main>
+    <footer>
+        <p><b>CyberSafe Nepal</b>. Think first, then click.</p>
+        <p> Developed by <b>Priyanka Mahato Kewat❤️</b> </p>
+        <p>Educational project, not an official government website. <a href="nepal-awareness.html#police">Report
+                cybercrime</a></p>
+    </footer>
+    <button id="top" aria-label="Back to top">↑</button>
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+
+</html>
